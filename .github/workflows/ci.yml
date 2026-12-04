@@ -7,7 +7,7 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
-    #defaults:
+    #zdefaults:
       #run:
         #working-directory: assistant_core_lab
     steps:
@@ -32,9 +32,9 @@ jobs:
   docker:
     needs: test
     runs-on: ubuntu-latest
-    #defaults:
-      #run:
-        #working-directory: assistant_core_lab
+    defaults:
+      run:
+        working-directory: assistant_core_lab
     steps:
       - uses: actions/checkout@v4
       - name: Build API image
